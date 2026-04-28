@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 
@@ -16,13 +16,9 @@
 }
 
 body{
-    font-family: "Inter", sans-serif;
     background-color: var(--color-fondo);
     background-image: url("https://www.transparenttextures.com/patterns/blizzard.png");
-}
 
-h1, h2, h3, h4, h5, .nombreDestacado{
-    font-family: "Grandstander", cursive;
 }
 
 /*ESTILOS HEADER*/
